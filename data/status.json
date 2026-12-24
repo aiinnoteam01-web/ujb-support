@@ -1,33 +1,32 @@
 {
- "updated_at": "2026-12-24T14:36+09:00",
+ "updated_at": "2026-12-24T23:45+09:00",
  "sources": {
   "gov24": {
    "name": "보조금24",
    "ok": true,
    "fetched": 10856,
    "kept": 2106,
-   "seconds": 22.6
+   "seconds": 23.3
   },
   "bizinfo": {
    "name": "기업마당",
-   "ok": true,
-   "fetched": 1070,
-   "kept": 326,
-   "seconds": 46.8
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)",
+   "kept": 324
   },
   "kstartup": {
    "name": "K-Startup",
    "ok": true,
    "fetched": 113,
    "kept": 60,
-   "seconds": 3.5
+   "seconds": 6.7
   },
   "jobaba": {
    "name": "경기도 잡아바",
    "ok": true,
    "fetched": 144,
    "kept": 58,
-   "seconds": 0.9
+   "seconds": 1.0
   }
  }
 }
