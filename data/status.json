@@ -1,30 +1,33 @@
 {
- "updated_at": "2026-12-25T14:29+09:00",
+ "updated_at": "2026-12-25T23:38+09:00",
  "sources": {
   "gov24": {
    "name": "보조금24",
    "ok": true,
    "fetched": 10849,
    "kept": 2106,
-   "seconds": 21.3
+   "seconds": 22.5
   },
   "bizinfo": {
    "name": "기업마당",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1421000/bizinfo/pblancBsnsService?serviceKey=QV2KCkNj07RXywkkUMMZeqfBlfrCbkDBzsL%2B9kl5C6IimN1tIJiQlGvR6QyY92RRwA",
-   "kept": 324
+   "ok": true,
+   "fetched": 1047,
+   "kept": 324,
+   "seconds": 47.6
   },
   "kstartup": {
    "name": "K-Startup",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /B552735/kisedKstartupService01/getAnnouncementInformation01?serviceKey=QV2KCkNj07RXywkkUMMZeqfBlfrCbkDBzsL%2B9kl5",
-   "kept": 59
+   "ok": true,
+   "fetched": 112,
+   "kept": 60,
+   "seconds": 4.3
   },
   "jobaba": {
    "name": "경기도 잡아바",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='openapi.gg.go.kr', port=443): Max retries exceeded with url: /JobFndtnSportPolocy?KEY=a7acdb0db9384269983fdc3f691deece&Type=json&pIndex=1&pSize=1000 (Caused by ConnectTimeout",
-   "kept": 57
+   "ok": true,
+   "fetched": 142,
+   "kept": 58,
+   "seconds": 0.7
   }
  }
 }
